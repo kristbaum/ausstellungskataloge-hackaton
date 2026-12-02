@@ -1,0 +1,531 @@
+{
+  "format": "wikibase-ingest",
+  "version": 2,
+  "id": "glaspalast1883-frame",
+  "project": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883 (frame)",
+  "origin": "der OCR des Katalogs bei der UB Heidelberg (https://doi.org/10.11588/diglit.61473)",
+  "language": "de",
+  "min_statements": 2,
+  "target": {
+    "name": "Wikidata",
+    "sparql": "https://query-next.wikidata.org/sparql"
+  },
+  "sources": {
+    "src:0009": {
+      "label": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883, S. i",
+      "url": "https://digi.ub.uni-heidelberg.de/diglit/intern_kunstausstellung_glaspalast_muenchen1883/0009",
+      "snaks": [
+        {
+          "property": "P248",
+          "value": "Q125314135"
+        },
+        {
+          "property": "P304",
+          "value": {
+            "type": "string",
+            "value": "i"
+          }
+        },
+        {
+          "property": "P854",
+          "value": {
+            "type": "string",
+            "value": "https://digi.ub.uni-heidelberg.de/diglit/intern_kunstausstellung_glaspalast_muenchen1883/0009"
+          }
+        }
+      ],
+      "text_path": "../pages/0009.txt"
+    }
+  },
+  "properties": {
+    "P31": {
+      "label": "ist ein(e)",
+      "datatype": "wikibase-item"
+    },
+    "P106": {
+      "label": "Tätigkeit",
+      "datatype": "wikibase-item"
+    },
+    "P170": {
+      "label": "Urheber",
+      "datatype": "wikibase-item"
+    },
+    "P248": {
+      "label": "Fundstelle",
+      "datatype": "wikibase-item"
+    },
+    "P276": {
+      "label": "Ort",
+      "datatype": "wikibase-item"
+    },
+    "P304": {
+      "label": "Seite(n)",
+      "datatype": "string"
+    },
+    "P356": {
+      "label": "DOI",
+      "datatype": "external-id"
+    },
+    "P361": {
+      "label": "Teil von",
+      "datatype": "wikibase-item"
+    },
+    "P393": {
+      "label": "Ausgabe",
+      "datatype": "string"
+    },
+    "P527": {
+      "label": "besteht aus",
+      "datatype": "wikibase-item"
+    },
+    "P528": {
+      "label": "Katalognummer",
+      "datatype": "string"
+    },
+    "P577": {
+      "label": "Veröffentlichungsdatum",
+      "datatype": "time"
+    },
+    "P585": {
+      "label": "Zeitpunkt",
+      "datatype": "time"
+    },
+    "P608": {
+      "label": "Ausstellung",
+      "datatype": "wikibase-item"
+    },
+    "P854": {
+      "label": "URL der Fundstelle",
+      "datatype": "url"
+    },
+    "P921": {
+      "label": "Hauptthema",
+      "datatype": "wikibase-item"
+    },
+    "P953": {
+      "label": "Volltext-URL",
+      "datatype": "url"
+    },
+    "P972": {
+      "label": "Katalog",
+      "datatype": "wikibase-item"
+    },
+    "P1343": {
+      "label": "beschrieben in",
+      "datatype": "wikibase-item"
+    },
+    "P1476": {
+      "label": "Titel",
+      "datatype": "monolingualtext"
+    },
+    "P10661": {
+      "label": "ausgestellter Urheber",
+      "datatype": "wikibase-item"
+    }
+  },
+  "source_entities": {
+    "_:catalogue": {
+      "kind": "catalogue",
+      "types": [
+        "Q780605",
+        "Q667276"
+      ],
+      "labels": {
+        "de": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883"
+      },
+      "descriptions": {
+        "de": "Ausstellungskatalog (1883)"
+      },
+      "status": "match",
+      "qid": "Q125314135",
+      "route_reason": "QID confirmed in catalogue.toml [wikidata].",
+      "source": "src:0009",
+      "quote": "ILLUSTRIRTER KATALOG DER C?-' INTERNATIONALEN KUNSTAUSSTELLUNG IM KÖNIGE. GLASPALASTE IN MÜNCHEN 1883. DRITTE AUFLAGE"
+    },
+    "_:series": {
+      "kind": "series",
+      "types": [
+        "Q124216082"
+      ],
+      "labels": {
+        "de": "Internationale Kunstausstellungen im Königlichen Glaspalaste zu München"
+      },
+      "descriptions": {
+        "de": "Ausstellungsserie"
+      },
+      "status": "match",
+      "qid": "Q134077914",
+      "route_reason": "QID confirmed in catalogue.toml [wikidata].",
+      "hint": "Not named on a page; from catalogue.toml."
+    },
+    "_:venue": {
+      "kind": "venue",
+      "types": [],
+      "labels": {
+        "de": "Glaspalast"
+      },
+      "descriptions": {
+        "de": "Ausstellungsgebäude in München"
+      },
+      "status": "match",
+      "qid": "Q319069",
+      "route_reason": "QID confirmed in catalogue.toml [wikidata].",
+      "source": "src:0009",
+      "quote": "GLASPALASTE IN MÜNCHEN"
+    }
+  },
+  "claims": [
+    {
+      "id": "catalogue:P31",
+      "subject": "_:catalogue",
+      "property": "P31",
+      "value": {
+        "type": "item",
+        "id": "Q780605",
+        "label": "Ausstellungskatalog – Verzeichnis oder Beschreibung der Exponate"
+      },
+      "reference": {
+        "source": "src:0009"
+      },
+      "quote": "ILLUSTRIRTER KATALOG DER C?-' INTERNATIONALEN KUNSTAUSSTELLUNG IM KÖNIGE. GLASPALASTE IN MÜNCHEN 1883. DRITTE AUFLAGE",
+      "extraction": "field",
+      "only_if_created": true,
+      "evidence": [
+        {
+          "type": "quote",
+          "polarity": "+",
+          "status": "verified",
+          "summary": "Textstelle in der Quelle gefunden",
+          "detail": {
+            "source": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883, S. i"
+          },
+          "by": "wikibase-ingest 4.0.0",
+          "at": "2026-12-02T15:59:08+00:00"
+        }
+      ],
+      "route": "direct",
+      "route_reason": "Copied from a labelled field; no hedge word. Risk: misreading, covered by the audit sample."
+    },
+    {
+      "id": "catalogue:P1476",
+      "subject": "_:catalogue",
+      "property": "P1476",
+      "value": {
+        "type": "monolingualtext",
+        "text": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883",
+        "lang": "de"
+      },
+      "reference": {
+        "source": "src:0009"
+      },
+      "quote": "ILLUSTRIRTER KATALOG DER C?-' INTERNATIONALEN KUNSTAUSSTELLUNG IM KÖNIGE. GLASPALASTE IN MÜNCHEN 1883. DRITTE AUFLAGE",
+      "extraction": "field",
+      "only_if_created": true,
+      "evidence": [
+        {
+          "type": "quote",
+          "polarity": "+",
+          "status": "verified",
+          "summary": "Textstelle in der Quelle gefunden",
+          "detail": {
+            "source": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883, S. i"
+          },
+          "by": "wikibase-ingest 4.0.0",
+          "at": "2026-12-02T15:59:08+00:00"
+        }
+      ],
+      "route": "curator",
+      "route_reason": "No game or direct rule for P1476; one expert decision."
+    },
+    {
+      "id": "catalogue:P393",
+      "subject": "_:catalogue",
+      "property": "P393",
+      "value": {
+        "type": "string",
+        "value": "3"
+      },
+      "reference": {
+        "source": "src:0009"
+      },
+      "quote": "ILLUSTRIRTER KATALOG DER C?-' INTERNATIONALEN KUNSTAUSSTELLUNG IM KÖNIGE. GLASPALASTE IN MÜNCHEN 1883. DRITTE AUFLAGE",
+      "extraction": "field",
+      "only_if_created": true,
+      "evidence": [
+        {
+          "type": "quote",
+          "polarity": "+",
+          "status": "verified",
+          "summary": "Textstelle in der Quelle gefunden",
+          "detail": {
+            "source": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883, S. i"
+          },
+          "by": "wikibase-ingest 4.0.0",
+          "at": "2026-12-02T15:59:08+00:00"
+        }
+      ],
+      "route": "curator",
+      "route_reason": "No game or direct rule for P393; one expert decision."
+    },
+    {
+      "id": "catalogue:P577",
+      "subject": "_:catalogue",
+      "property": "P577",
+      "value": {
+        "type": "time",
+        "time": "+1883-00-00T00:00:00Z",
+        "precision": 9
+      },
+      "reference": {
+        "source": "src:0009"
+      },
+      "quote": "ILLUSTRIRTER KATALOG DER C?-' INTERNATIONALEN KUNSTAUSSTELLUNG IM KÖNIGE. GLASPALASTE IN MÜNCHEN 1883. DRITTE AUFLAGE",
+      "extraction": "field",
+      "only_if_created": true,
+      "evidence": [
+        {
+          "type": "quote",
+          "polarity": "+",
+          "status": "verified",
+          "summary": "Textstelle in der Quelle gefunden",
+          "detail": {
+            "source": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883, S. i"
+          },
+          "by": "wikibase-ingest 4.0.0",
+          "at": "2026-12-02T15:59:08+00:00"
+        }
+      ],
+      "route": "curator",
+      "route_reason": "No game or direct rule for P577; one expert decision."
+    },
+    {
+      "id": "catalogue:P356",
+      "subject": "_:catalogue",
+      "property": "P356",
+      "value": {
+        "type": "string",
+        "value": "10.11588/DIGLIT.61473"
+      },
+      "reference": {
+        "source": "src:0009"
+      },
+      "extraction": "field",
+      "only_if_created": true,
+      "hint": "DOI of the UB Heidelberg copy (catalogue.toml).",
+      "evidence": [],
+      "route": "curator",
+      "route_reason": "No passage to check the claim against."
+    },
+    {
+      "id": "catalogue:P953",
+      "subject": "_:catalogue",
+      "property": "P953",
+      "value": {
+        "type": "string",
+        "value": "https://digi.ub.uni-heidelberg.de/diglit/intern_kunstausstellung_glaspalast_muenchen1883"
+      },
+      "reference": {
+        "source": "src:0009"
+      },
+      "extraction": "field",
+      "hint": "The UB Heidelberg copy (catalogue.toml).",
+      "evidence": [],
+      "route": "curator",
+      "route_reason": "No passage to check the claim against."
+    },
+    {
+      "id": "exhibition:P31",
+      "subject": "_:catalogue",
+      "property": "P31",
+      "value": {
+        "type": "item",
+        "id": "Q667276",
+        "label": "Kunstausstellung – temporäre Präsentation von Gemälden, Grafiken, Fotografien oder Skulpturen"
+      },
+      "reference": {
+        "source": "src:0009"
+      },
+      "quote": "INTERNATIONALEN KUNSTAUSSTELLUNG IM KÖNIGE. GLASPALASTE IN MÜNCHEN 1883.",
+      "extraction": "field",
+      "only_if_created": true,
+      "evidence": [
+        {
+          "type": "quote",
+          "polarity": "+",
+          "status": "verified",
+          "summary": "Textstelle in der Quelle gefunden",
+          "detail": {
+            "source": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883, S. i"
+          },
+          "by": "wikibase-ingest 4.0.0",
+          "at": "2026-12-02T15:59:08+00:00"
+        }
+      ],
+      "route": "direct",
+      "route_reason": "Copied from a labelled field; no hedge word. Risk: misreading, covered by the audit sample."
+    },
+    {
+      "id": "exhibition:P585",
+      "subject": "_:catalogue",
+      "property": "P585",
+      "value": {
+        "type": "time",
+        "time": "+1883-00-00T00:00:00Z",
+        "precision": 9
+      },
+      "reference": {
+        "source": "src:0009"
+      },
+      "quote": "INTERNATIONALEN KUNSTAUSSTELLUNG IM KÖNIGE. GLASPALASTE IN MÜNCHEN 1883.",
+      "extraction": "field",
+      "only_if_created": true,
+      "evidence": [
+        {
+          "type": "quote",
+          "polarity": "+",
+          "status": "verified",
+          "summary": "Textstelle in der Quelle gefunden",
+          "detail": {
+            "source": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883, S. i"
+          },
+          "by": "wikibase-ingest 4.0.0",
+          "at": "2026-12-02T15:59:08+00:00"
+        }
+      ],
+      "route": "curator",
+      "route_reason": "No game or direct rule for P585; one expert decision."
+    },
+    {
+      "id": "exhibition:P276",
+      "subject": "_:catalogue",
+      "property": "P276",
+      "value": "_:venue",
+      "reference": {
+        "source": "src:0009"
+      },
+      "quote": "INTERNATIONALEN KUNSTAUSSTELLUNG IM KÖNIGE. GLASPALASTE IN MÜNCHEN 1883.",
+      "extraction": "field",
+      "evidence": [
+        {
+          "type": "quote",
+          "polarity": "+",
+          "status": "verified",
+          "summary": "Textstelle in der Quelle gefunden",
+          "detail": {
+            "source": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883, S. i"
+          },
+          "by": "wikibase-ingest 4.0.0",
+          "at": "2026-12-02T15:59:08+00:00"
+        },
+        {
+          "type": "exists",
+          "polarity": "+",
+          "status": "verified",
+          "summary": "schon auf Q125314135; ergänzt den Beleg",
+          "detail": {
+            "statement_id": "Q125314135$6AB6651D-1609-4145-AD7D-F440677F476D"
+          },
+          "by": "wikibase-ingest 4.0.0",
+          "at": "2026-12-02T15:59:08+00:00"
+        }
+      ],
+      "statement_id": "Q125314135$6AB6651D-1609-4145-AD7D-F440677F476D",
+      "route": "direct",
+      "route_reason": "Copied from a labelled field; no hedge word. Risk: misreading, covered by the audit sample. Already on Wikidata (Q125314135$6AB6651D-1609-4145-AD7D-F440677F476D): adds the reference."
+    },
+    {
+      "id": "exhibition:P361",
+      "subject": "_:catalogue",
+      "property": "P361",
+      "value": "_:series",
+      "reference": {
+        "source": "src:0009"
+      },
+      "quote": "INTERNATIONALEN KUNSTAUSSTELLUNG IM KÖNIGE. GLASPALASTE IN MÜNCHEN 1883.",
+      "extraction": "field",
+      "evidence": [
+        {
+          "type": "quote",
+          "polarity": "+",
+          "status": "verified",
+          "summary": "Textstelle in der Quelle gefunden",
+          "detail": {
+            "source": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883, S. i"
+          },
+          "by": "wikibase-ingest 4.0.0",
+          "at": "2026-12-02T15:59:08+00:00"
+        },
+        {
+          "type": "exists",
+          "polarity": "+",
+          "status": "verified",
+          "summary": "schon auf Q125314135; ergänzt den Beleg",
+          "detail": {
+            "statement_id": "Q125314135$61A81CD7-D6D6-43D0-8956-5FBABF6FA962"
+          },
+          "by": "wikibase-ingest 4.0.0",
+          "at": "2026-12-02T15:59:08+00:00"
+        }
+      ],
+      "statement_id": "Q125314135$61A81CD7-D6D6-43D0-8956-5FBABF6FA962",
+      "route": "direct",
+      "route_reason": "Copied from a labelled field; no hedge word. Risk: misreading, covered by the audit sample. Already on Wikidata (Q125314135$61A81CD7-D6D6-43D0-8956-5FBABF6FA962): adds the reference."
+    },
+    {
+      "id": "series:P527",
+      "subject": "_:series",
+      "property": "P527",
+      "value": "_:catalogue",
+      "reference": {
+        "source": "src:0009"
+      },
+      "quote": "INTERNATIONALEN KUNSTAUSSTELLUNG IM KÖNIGE. GLASPALASTE IN MÜNCHEN 1883.",
+      "extraction": "field",
+      "evidence": [
+        {
+          "type": "quote",
+          "polarity": "+",
+          "status": "verified",
+          "summary": "Textstelle in der Quelle gefunden",
+          "detail": {
+            "source": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883, S. i"
+          },
+          "by": "wikibase-ingest 4.0.0",
+          "at": "2026-12-02T15:59:08+00:00"
+        },
+        {
+          "type": "exists",
+          "polarity": "+",
+          "status": "verified",
+          "summary": "schon auf Q134077914; ergänzt den Beleg",
+          "detail": {
+            "statement_id": "Q134077914$807e737e-41dd-d2a5-4060-a6c652ceede6"
+          },
+          "by": "wikibase-ingest 4.0.0",
+          "at": "2026-12-02T15:59:08+00:00"
+        }
+      ],
+      "statement_id": "Q134077914$807e737e-41dd-d2a5-4060-a6c652ceede6",
+      "route": "direct",
+      "route_reason": "Copied from a labelled field; no hedge word. Risk: misreading, covered by the audit sample. Already on Wikidata (Q134077914$807e737e-41dd-d2a5-4060-a6c652ceede6): adds the reference."
+    },
+    {
+      "id": "series:P31",
+      "subject": "_:series",
+      "property": "P31",
+      "value": {
+        "type": "item",
+        "id": "Q124216082",
+        "label": "Ausstellungsreihe – Serie von Ausstellungen"
+      },
+      "reference": {
+        "source": "src:0009"
+      },
+      "extraction": "field",
+      "only_if_created": true,
+      "evidence": [],
+      "route": "direct",
+      "route_reason": "Structure of the source (where an entity belongs), no passage needed."
+    }
+  ]
+}

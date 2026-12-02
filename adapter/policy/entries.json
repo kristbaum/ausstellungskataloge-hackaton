@@ -1,0 +1,9 @@
+{
+  "auto_match": [
+    ["name", "class", "relation:P106"],
+    ["name", "class", "relation:P170"]
+  ],
+  "exclude": ["identifier", "date", "class", "relation"],
+  "min_name": {"person": 0.85, "painting": 0.6, "sculpture": 0.6, "artwork": 0.6},
+  "create_route": "curator"
+}

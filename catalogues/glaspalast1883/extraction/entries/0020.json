@@ -1,0 +1,46 @@
+{
+ "scan": 20,
+ "entries": [
+  {
+   "nr": "994",
+   "kind": "painting",
+   "artist": {
+    "printed": "Kalckreuth, Leopold Graf von",
+    "name": "Leopold von Kalckreuth",
+    "place": "München",
+    "search_names": [
+     "Leopold Graf von Kalckreuth"
+    ]
+   },
+   "title": "Leichenbegängniss bei Dachau",
+   "quote": "994 Kalckreuth, Leopold Graf von, München. Leichen-\nbegängniss bei Dachau.*"
+  },
+  {
+   "nr": "1013",
+   "kind": "painting",
+   "artist": {
+    "printed": "Kaulbach, Friedrich",
+    "name": "Friedrich Kaulbach",
+    "place": "Hannover",
+    "search_names": [
+     "Friedrich August von Kaulbach",
+     "Friedrich Kaulbach (Maler, 1822)"
+    ]
+   },
+   "title": "Portrait des Herrn Landrath v. Rössing",
+   "quote": "1013 Kaulbach, Friedrich, Professor, Hofmaler, Ritter etc.,\nHannover. Portrait des Herrn Landrath v. Rössing."
+  },
+  {
+   "nr": "1180",
+   "kind": "painting",
+   "artist": {
+    "printed": "Liebermann, Max",
+    "name": "Max Liebermann",
+    "place": "München"
+   },
+   "title": "Die Schusterwerkstatt",
+   "quote": "1180 Liebermann, Max, Mün-\nchen. Die Schuster-\nwerkstatt.",
+   "notes": "Two-column page: the number is only next to the name in the PDF's layout text (pdftotext -layout), not in the ALTO reading order."
+  }
+ ]
+}

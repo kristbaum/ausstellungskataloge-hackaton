@@ -1,0 +1,8 @@
+# the catalogue PDFs (download from UB Heidelberg, see docs/approach.md)
+pdfs/
+# page texts are regenerated from the PDFs: `kataloge pages <catalogue>`
+runs/*/pages/
+runs/*/pages.json
+.venv/
+__pycache__/
+*.egg-info/

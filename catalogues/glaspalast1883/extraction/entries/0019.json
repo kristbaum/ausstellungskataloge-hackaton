@@ -1,0 +1,103 @@
+{
+ "scan": 19,
+ "entries": [
+  {
+   "nr": "819",
+   "kind": "painting",
+   "artist": {
+    "printed": "Hennings, J. F.",
+    "name": "J. F. Hennings",
+    "place": "München",
+    "search_names": [
+     "Johann Friedrich Hennings",
+     "Hennings"
+    ]
+   },
+   "title": "Canal in Amsterdam",
+   "quote": "819 Hennings, J. F., München. Canal in Amsterdam.*"
+  },
+  {
+   "nr": "1064",
+   "kind": "painting",
+   "artist": {
+    "printed": "Knabl, C.",
+    "name": "C. Knabl",
+    "place": "München",
+    "search_names": [
+     "Knabl"
+    ]
+   },
+   "title": "Holzfahrt im baier. Hochgebirge",
+   "quote": "1064 Knabl, C„ München. Holzfahrt im baier. Hochgebirge.*"
+  },
+  {
+   "nr": "1814",
+   "kind": "painting",
+   "artist": {
+    "printed": "Schmid, Mathias",
+    "name": "Mathias Schmid",
+    "place": "München",
+    "search_names": [
+     "Matthias Schmid"
+    ]
+   },
+   "title": "Rettung",
+   "quote": "1814*Schmid, Mathias, München. Rettung.*",
+   "notes": "Abgebildet auf S. 6."
+  },
+  {
+   "nr": "1649",
+   "kind": "painting",
+   "artist": {
+    "printed": "Rettich, C.",
+    "name": "C. Rettich",
+    "place": "Weimar",
+    "search_names": [
+     "Karl Rettich",
+     "Carl Rettich"
+    ]
+   },
+   "title": "Ostseestrand mit Wildenten",
+   "quote": "1649 Rettich, C., Weimar. Ostseestrand mit Wildenten.*"
+  },
+  {
+   "nr": "523",
+   "kind": "painting",
+   "artist": {
+    "printed": "Eberle, Adolf",
+    "name": "Adolf Eberle",
+    "place": "München"
+   },
+   "title": "Im Hundestall",
+   "quote": "523*Eberle, Adolf, München. Im Hundestall.",
+   "notes": "Abgebildet auf S. 7."
+  },
+  {
+   "nr": "750",
+   "kind": "painting",
+   "artist": {
+    "printed": "Habermann, Hugo Frhr. v.",
+    "name": "Hugo von Habermann",
+    "place": "München",
+    "search_names": [
+     "Hugo Freiherr von Habermann",
+     "Hugo Habermann"
+    ]
+   },
+   "title": "Damenportrait",
+   "quote": "750 Habermann, Hugo Frhr.v., München. Damenportrait."
+  },
+  {
+   "nr": "1833",
+   "kind": "painting",
+   "artist": {
+    "printed": "Schönleber, Gust.",
+    "name": "Gustav Schönleber",
+    "place": "Karlsruhe"
+   },
+   "title": "Holländisches Dorf",
+   "quote": "1833* Schönleber, Gust., Prof., Karlsruhe. HolländischesDorf.",
+   "notes": "Eigenthum der grossh. Gallerie Karlsruhe. Abgebildet auf S. 8."
+  }
+ ]
+}

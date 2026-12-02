@@ -1,0 +1,57 @@
+{
+ "scan": 21,
+ "entries": [
+  {
+   "nr": "2018",
+   "kind": "painting",
+   "artist": {
+    "printed": "Thoma, Hans",
+    "name": "Hans Thoma",
+    "place": "Frankfurt a. M."
+   },
+   "title": "Portrait",
+   "quote": "2018 Thoma, Hans, Frankfurt a. M. Portrait."
+  },
+  {
+   "nr": "1061",
+   "kind": "painting",
+   "artist": {
+    "printed": "Klinger, M.",
+    "name": "Max Klinger",
+    "place": "Berlin",
+    "search_names": [
+     "M. Klinger"
+    ]
+   },
+   "title": "Am Abend",
+   "quote": "io6i*Klinger, M., Berlin. Am Abend.*",
+   "notes": "OCR reads 'io6i'; 1061 fits the alphabetical order (Kaulbach 1013/1020 < Klinger < Knabl 1064)."
+  },
+  {
+   "nr": "744a",
+   "kind": "painting",
+   "artist": {
+    "printed": "Gysis, N.",
+    "name": "Nikolaos Gysis",
+    "place": "München",
+    "search_names": [
+     "N. Gysis",
+     "Nikolaus Gysis"
+    ]
+   },
+   "title": "Alter Mann",
+   "quote": "744aGysis, N., München. Alter Mann.*"
+  },
+  {
+   "nr": "1254",
+   "kind": "painting",
+   "artist": {
+    "printed": "Marc, Wilhelm",
+    "name": "Wilhelm Marc",
+    "place": "München"
+   },
+   "title": "Morgengebet",
+   "quote": "1254 Marc, Wilhelm, München. Morgengebet.*"
+  }
+ ]
+}

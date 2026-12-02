@@ -1,0 +1,18 @@
+# Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883, 3. Auflage
+title = "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883"
+short = "Glaspalast München 1883"          # used in descriptions of new items
+year = 1883
+language = "de"
+
+# UB Heidelberg: https://doi.org/10.11588/diglit.61473
+pdf = "pdfs/intern_kunstausstellung_glaspalast_muenchen1883__z3.pdf"
+heidelberg_id = "intern_kunstausstellung_glaspalast_muenchen1883"   # .../diglit/<heidelberg_id>/<scan>
+doi = "10.11588/diglit.61473"
+
+# Items that already exist (each looked up on Wikidata). A role listed here is
+# matched in the frame pipeline; roles left out are reconciled there.
+[wikidata]
+catalogue = "Q125314135"    # one item for exhibition and catalogue ("Kunstausstellung und Katalog")
+exhibition = "Q125314135"
+series = "Q134077914"       # Internationale Kunstausstellungen im Königlichen Glaspalaste zu München
+venue = "Q319069"           # Glaspalast

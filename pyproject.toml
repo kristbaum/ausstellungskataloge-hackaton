@@ -1,0 +1,19 @@
+[project]
+name = "kataloge"
+version = "0.1.0"
+description = "Exhibition catalogues (UB Heidelberg PDFs) to Wikidata, with wikibase-ingest"
+requires-python = ">=3.11"
+dependencies = ["pypdf>=5"]
+
+[project.scripts]
+kataloge = "kataloge.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kataloge"]
+
+[tool.ruff]
+line-length = 120

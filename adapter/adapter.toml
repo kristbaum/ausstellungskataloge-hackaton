@@ -1,0 +1,24 @@
+# wikibase-ingest adapter: exhibition catalogues (UB Heidelberg PDFs) → Wikidata.
+# The ingest files are written by `kataloge build <catalogue> <pipeline>`; `kataloge run` runs both.
+name = "ausstellungskataloge"
+description = "Exhibition catalogues (UB Heidelberg PDFs) → Wikidata: catalogue, exhibition, series, venue, artists, works"
+cwd = ".."
+
+[options]
+on_no_match = "curator"     # creation is decided per kind in src/kataloge/notability.py
+
+[pipelines.frame]
+description = "The catalogue, its exhibition, the exhibition series and the venue"
+build = "uv run kataloge build {catalogue} frame"
+policy = "policy/frame.json"
+candidates = [{method = "label", keep = 5}]
+
+[pipelines.entries]
+description = "Artists and works, one extraction file per catalogue page"
+build = "uv run kataloge build {catalogue} entries"
+policy = "policy/entries.json"
+candidates = [
+  {method = "label", kind = "person", keep = 5},
+  # works are searched only among the works of their matched artist (attribute P170)
+  {method = "relation", property = "P170", kind = ["painting", "sculpture", "artwork"], keep = 5},
+]

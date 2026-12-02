@@ -1,0 +1,24 @@
+{
+ "catalogue": {
+  "scan": 9,
+  "title": "Illustrirter Katalog der internationalen Kunstausstellung im kgl. Glaspalaste in München 1883",
+  "edition": "3",
+  "year": 1883,
+  "quote": "ILLUSTRIRTER KATALOG DER C?-' INTERNATIONALEN KUNSTAUSSTELLUNG IM KÖNIGE. GLASPALASTE IN MÜNCHEN 1883. DRITTE AUFLAGE"
+ },
+ "exhibition": {
+  "scan": 9,
+  "label": "Internationale Kunstausstellung im Königl. Glaspalaste in München 1883",
+  "year": 1883,
+  "quote": "INTERNATIONALEN KUNSTAUSSTELLUNG IM KÖNIGE. GLASPALASTE IN MÜNCHEN 1883."
+ },
+ "series": {
+  "label": "Internationale Kunstausstellungen im Königlichen Glaspalaste zu München"
+ },
+ "venue": {
+  "scan": 9,
+  "label": "Glaspalast",
+  "description": "Ausstellungsgebäude in München",
+  "quote": "GLASPALASTE IN MÜNCHEN"
+ }
+}
